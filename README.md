@@ -25,7 +25,7 @@ $ cat ./profile.json
 
 </td>
 <td width="280" align="center" valign="middle">
-<img src="https://media.giphy.com/media/qgQUglUBYXGVG/giphy.gif" width="280" alt="Coding animation" />
+<img src="https://media.giphy.com/media/L05HgB2h6qICDs5Sms/giphy.gif" width="280" alt="Coding animation" />
 </td>
 </tr>
 </table>
