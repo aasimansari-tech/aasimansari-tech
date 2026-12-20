@@ -5,8 +5,8 @@
 </div>
 
 <table>
-  <tr>
-    <td valign="top">
+<tr>
+<td valign="top">
 
 ```bash
 $ cat ./profile.json
@@ -23,11 +23,11 @@ $ cat ./profile.json
 }
 ```
 
-    </td>
-    <td width="300" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/qgQUglUBYXGVG/giphy.gif" width="280" alt="Coding animation" />
-    </td>
-  </tr>
+</td>
+<td width="280" align="center" valign="middle">
+<img src="https://media.giphy.com/media/qgQUglUBYXGVG/giphy.gif" width="280" alt="Coding animation" />
+</td>
+</tr>
 </table>
 
 ---
