@@ -4,6 +4,10 @@
 
 </div>
 
+<table>
+  <tr>
+    <td valign="top">
+
 ```bash
 $ cat ./profile.json
 {
@@ -18,6 +22,13 @@ $ cat ./profile.json
   "status": "Shipping projects & solving algorithmic puzzles"
 }
 ```
+
+    </td>
+    <td width="300" align="center" valign="middle">
+      <img src="https://media.giphy.com/media/qgQUglUBYXGVG/giphy.gif" width="280" alt="Coding animation" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -67,6 +78,15 @@ $ cat ./profile.json
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=FACC15)
 ![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316)
 ![Data Analysis](https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8)
+
+</div>
+
+### 🤝 Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/mohammad-aasim-ansari)
+[![Email](https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8)](mailto:aasimkhalilabad6@gmail.com)
 
 </div>
 
