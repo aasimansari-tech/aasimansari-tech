@@ -6,7 +6,7 @@
 
 <table>
 <tr>
-<td valign="top">
+<td valign="middle">
 
 ```bash
 $ cat ./profile.json
@@ -24,8 +24,10 @@ $ cat ./profile.json
 ```
 
 </td>
-<td width="280" align="center" valign="middle">
-<img src="https://media.giphy.com/media/L05HgB2h6qICDs5Sms/giphy.gif" width="280" alt="Coding animation" />
+<td align="center" valign="middle">
+
+<img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="280" alt="Coding animation" />
+
 </td>
 </tr>
 </table>
@@ -80,6 +82,8 @@ $ cat ./profile.json
 ![Data Analysis](https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8)
 
 </div>
+
+---
 
 ### 🤝 Connect
 
