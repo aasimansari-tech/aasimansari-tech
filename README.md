@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=180&section=header&text=aasim@github:~$%20whoami&fontSize=36&fontColor=38BDF8&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%E2%80%A2%20C++%20Algorithms%20%E2%80%A2%20Developer%20Tools&descAlignY=62&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=180&section=header&text=aasim@github:~$%20whoami&fontSize=36&fontColor=38BDF8&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%E2%80%A2%20C%2B%2B%20Algorithms%20%E2%80%A2%20Developer%20Tools&descAlignY=62&descSize=16" width="100%" />
 
 </div>
 
@@ -9,7 +9,11 @@ $ cat ./profile.json
 {
   "name": "Aasim Ansari",
   "handle": "@aasimansari-tech",
-  "focus": ["Data & Network Analytics", "C++ Algorithms", "Automation & Web Utilities"],
+  "focus": [
+    "Data & Network Analytics",
+    "C++ Algorithms",
+    "Automation & Web Utilities"
+  ],
   "languages": ["Python", "C++", "JavaScript"],
   "status": "Shipping projects & solving algorithmic puzzles"
 }
