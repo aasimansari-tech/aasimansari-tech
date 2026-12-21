@@ -46,7 +46,7 @@ $ cat ./profile.json
       <p>Turning messy datasets into clear stories and pipelines.</p>
       <ul>
         <li><a href="https://github.com/aasimansari-tech/Online-Music-Store-Database-Auditing"><b>Online-Music-Store-Database-Auditing</b></a><br/><sub>TypeScript project</sub></li>
-        <li><a href="https://github.com/aasimansari-tech/LEETCODE-QS"><b>LEETCODE-QS</b></a><br/><sub>⚡ Curated collection of C++ LeetCode solutions for data structures, algorithms, and interview prep.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Global-Macroeconomic-Auditing"><b>Global-Macroeconomic-Auditing</b></a><br/><sub>TypeScript project</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Superstore-Analytics-Pipeline"><b>Superstore-Analytics-Pipeline</b></a><br/><sub>🚀 End-to-end retail analytics pipeline transforming Superstore sales data into actionable KPIs.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Amazon-Electronics-Sales-Data-Analysis"><b>Amazon-Electronics-Sales-Data-Analysis</b></a><br/><sub>🛒 Exploratory data analysis of Amazon electronics sales — revenue drivers, pricing trends, and category insights.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Zomato-Network-Analysis"><b>Zomato-Network-Analysis</b></a><br/><sub>📊 Network & graph analysis exploring restaurant ecosystems, clusters, and patterns in Zomato data.</sub></li>
@@ -56,6 +56,7 @@ $ cat ./profile.json
       <h4>⚡ Algorithms & C++</h4>
       <p>Low-level speed, state spaces, and problem solving.</p>
       <ul>
+        <li><a href="https://github.com/aasimansari-tech/LEETCODE-QS"><b>LEETCODE-QS</b></a><br/><sub>⚡ Curated collection of C++ LeetCode solutions for data structures, algorithms, and interview prep.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/RCube-Solver"><b>RCube-Solver</b></a><br/><sub>🧊 Fast, algorithmic Rubik's Cube solver written in C++.</sub></li>
       </ul>
     </td>
@@ -63,7 +64,6 @@ $ cat ./profile.json
       <h4>🛠️ Dev Utilities & Web</h4>
       <p>Lightweight tools and interactive JS/Python builds.</p>
       <ul>
-        <li><a href="https://github.com/aasimansari-tech/Global-Macroeconomic-Auditing"><b>Global-Macroeconomic-Auditing</b></a><br/><sub>TypeScript project</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Shuffle-Card-Deck"><b>Shuffle-Card-Deck</b></a><br/><sub>🃏 Interactive JavaScript card-deck shuffler and state simulation.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Slack_Archiver"><b>Slack_Archiver</b></a><br/><sub>🗄️ Lightweight Python utility to export and archive Slack workspace messages and history.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Github_Timeline"><b>Github_Timeline</b></a><br/><sub>⏳ Interactive JavaScript timeline visualizing GitHub activity and repository milestones.</sub></li>
@@ -109,7 +109,7 @@ $ cat ./profile.json
 
 <!-- AUTO-PULSE:START -->
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aasimansari-tech&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aasimansari-tech&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&v=30825589124" alt="GitHub Streak" />
 </div>
 <!-- AUTO-PULSE:END -->
 
