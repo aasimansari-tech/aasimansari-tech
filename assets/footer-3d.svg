@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 120" width="100%">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#07070B" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#090912"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07070B" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#07070B" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fglow" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="120" rx="12" fill="url(#fbg)"/>
+  <path d="M 40 96 Q 400 24 760 96" fill="none" stroke="url(#arcGrad)" stroke-width="3" filter="url(#fglow)">
+    <animate attributeName="stroke-opacity" values="0.6;1;0.6" dur="3.5s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="260" cy="54" r="2" fill="#38BDF8">
+    <animate attributeName="cy" values="64;26;64" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="540" cy="54" r="2" fill="#A855F7">
+    <animate attributeName="cy" values="64;22;64" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="400" y="96" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" fill="#94A3B8">⚡ Built with curiosity — leave a ⭐ on any repo to fuel the orbit!</text>
+</svg>
