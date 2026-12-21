@@ -1,10 +1,4 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=180&section=header&text=aasim@github:~$%20whoami&fontSize=36&fontColor=38BDF8&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%E2%80%A2%20C%2B%2B%20Algorithms%20%E2%80%A2%20Developer%20Tools&descAlignY=62&descSize=16" width="100%" />
-
-</div>
-
-<img align="right" width="190" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Coding animation" />
+<div align="center"><img src="./assets/hero-3d.svg" width="100%" alt="3D Hero" /></div>
 
 ```bash
 $ cat ./profile.json
@@ -112,5 +106,4 @@ $ cat ./profile.json
 </details>
 
 <div align="center">
-  <sub>⚡ <code>gh repo view aasimansari-tech --web</code> • Built with curiosity — leave a ⭐ if you found something cool!</sub>
-</div>
+  <div align="center"><img src="./assets/footer-3d.svg" width="100%" alt="Cosmic Horizon Footer" /></div>
