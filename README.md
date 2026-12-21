@@ -45,30 +45,34 @@ $ cat ./profile.json
       <h4>📊 Data & Network Analytics</h4>
       <p>Turning messy datasets into clear stories and pipelines.</p>
       <ul>
-        <li><a href="https://github.com/aasimansari-tech/Zomato-Network-Analysis"><b>Zomato-Network-Analysis</b></a><br/><sub>Graph & network exploration of restaurant ecosystems</sub></li>
-        <li><a href="https://github.com/aasimansari-tech/Amazon-Electronics-Sales-Data-Analysis"><b>Amazon-Electronics-Sales</b></a><br/><sub>Revenue trends, pricing & product insights</sub></li>
-        <li><a href="https://github.com/aasimansari-tech/Superstore-Analytics-Pipeline"><b>Superstore-Analytics-Pipeline</b></a><br/><sub>End-to-end retail data processing & KPIs</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Online-Music-Store-Database-Auditing"><b>Online-Music-Store-Database-Auditing</b></a><br/><sub>TypeScript project</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/LEETCODE-QS"><b>LEETCODE-QS</b></a><br/><sub>⚡ Curated collection of C++ LeetCode solutions for data structures, algorithms, and interview prep.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Superstore-Analytics-Pipeline"><b>Superstore-Analytics-Pipeline</b></a><br/><sub>🚀 End-to-end retail analytics pipeline transforming Superstore sales data into actionable KPIs.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Amazon-Electronics-Sales-Data-Analysis"><b>Amazon-Electronics-Sales-Data-Analysis</b></a><br/><sub>🛒 Exploratory data analysis of Amazon electronics sales — revenue drivers, pricing trends, and category insights.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Zomato-Network-Analysis"><b>Zomato-Network-Analysis</b></a><br/><sub>📊 Network & graph analysis exploring restaurant ecosystems, clusters, and patterns in Zomato data.</sub></li>
       </ul>
     </td>
     <td width="33%" valign="top">
       <h4>⚡ Algorithms & C++</h4>
       <p>Low-level speed, state spaces, and problem solving.</p>
       <ul>
-        <li><a href="https://github.com/aasimansari-tech/RCube-Solver"><b>RCube-Solver</b></a><br/><sub>Fast Rubik's Cube solver in C++</sub></li>
-        <li><a href="https://github.com/aasimansari-tech/LEETCODE-QS"><b>LEETCODE-QS</b></a><br/><sub>Curated C++ solutions for DSA & interviews</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/RCube-Solver"><b>RCube-Solver</b></a><br/><sub>🧊 Fast, algorithmic Rubik's Cube solver written in C++.</sub></li>
       </ul>
     </td>
     <td width="33%" valign="top">
       <h4>🛠️ Dev Utilities & Web</h4>
-      <p>Lightweight tools and interactive JS experiments.</p>
+      <p>Lightweight tools and interactive JS/Python builds.</p>
       <ul>
-        <li><a href="https://github.com/aasimansari-tech/Github_Timeline"><b>Github_Timeline</b></a><br/><sub>Visualizing GitHub activity as a timeline</sub></li>
-        <li><a href="https://github.com/aasimansari-tech/Slack_Archiver"><b>Slack_Archiver</b></a><br/><sub>Python utility for archiving Slack history</sub></li>
-        <li><a href="https://github.com/aasimansari-tech/Shuffle-Card-Deck"><b>Shuffle-Card-Deck</b></a><br/><sub>Interactive card-deck shuffling in JS</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Global-Macroeconomic-Auditing"><b>Global-Macroeconomic-Auditing</b></a><br/><sub>TypeScript project</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Shuffle-Card-Deck"><b>Shuffle-Card-Deck</b></a><br/><sub>🃏 Interactive JavaScript card-deck shuffler and state simulation.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Slack_Archiver"><b>Slack_Archiver</b></a><br/><sub>🗄️ Lightweight Python utility to export and archive Slack workspace messages and history.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Github_Timeline"><b>Github_Timeline</b></a><br/><sub>⏳ Interactive JavaScript timeline visualizing GitHub activity and repository milestones.</sub></li>
       </ul>
     </td>
   </tr>
 </table>
+
+<p align="center"><sub>📦 <b>10</b> Public Repositories • ⭐ <b>0</b> Total Stars • Auto-synced via GitHub Actions</sub></p>
 <!-- AUTO-REPOS:END -->
 
 ---
@@ -78,9 +82,10 @@ $ cat ./profile.json
 <!-- AUTO-STACK:START -->
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=38BDF8)
 ![C++](https://img.shields.io/badge/C++-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=FACC15)
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
 ![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316)
 ![Data Analysis](https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8)
 
