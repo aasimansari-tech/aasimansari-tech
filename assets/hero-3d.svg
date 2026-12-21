@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07070B"/>
+      <stop offset="55%" stop-color="#0D111C"/>
+      <stop offset="100%" stop-color="#130D24"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#7C3AED" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#07070B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cubeTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4C1D95" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <filter id="neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Canvas + Studio Spotlight -->
+  <rect width="800" height="320" rx="16" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect width="800" height="320" rx="16" fill="url(#glowCyan)"/>
+
+  <!-- 3D Perspective Floor Grid -->
+  <g stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1">
+    <line x1="0" y1="265" x2="800" y2="265"/>
+    <line x1="0" y1="282" x2="800" y2="282"/>
+    <line x1="0" y1="302" x2="800" y2="302"/>
+    <line x1="400" y1="210" x2="60" y2="320"/>
+    <line x1="400" y1="210" x2="220" y2="320"/>
+    <line x1="400" y1="210" x2="400" y2="320"/>
+    <line x1="400" y1="210" x2="580" y2="320"/>
+    <line x1="400" y1="210" x2="740" y2="320"/>
+  </g>
+
+  <!-- Animated PCB Data Traces -->
+  <path d="M 30 160 L 170 160 L 210 125 L 280 125" fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="0" to="-56" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 770 160 L 630 160 L 590 195 L 520 195" fill="none" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="8 6">
+    <animate attributeName="stroke-dashoffset" from="0" to="56" dur="2.5s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Oversized Occluded Display Type (behind 3D centerpiece) -->
+  <text x="400" y="176" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="68" font-weight="900" letter-spacing="8" fill="#FFFFFF" fill-opacity="0.08">AASIM ANSARI</text>
+
+  <!-- Rotating 3D Orbital Eclipse Rings -->
+  <g transform="translate(400,152)">
+    <ellipse rx="145" ry="44" fill="none" stroke="url(#ringGrad)" stroke-width="1.6" stroke-opacity="0.65" transform="rotate(-14)">
+      <animateTransform attributeName="transform" type="rotate" from="-14" to="346" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse rx="115" ry="34" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="10 8" stroke-opacity="0.5" transform="rotate(18)">
+      <animateTransform attributeName="transform" type="rotate" from="18" to="-342" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Orbiting Satellite Node -->
+    <circle r="4.5" fill="#38BDF8" filter="url(#neon)">
+      <animateMotion dur="6s" repeatCount="indefinite" path="M -140 0 A 140 42 0 1 0 140 0 A 140 42 0 1 0 -140 0"/>
+    </circle>
+
+    <!-- Floating 3D Isometric Glass/Anodized Cube -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-7; 0,7; 0,-7" dur="4.2s" repeatCount="indefinite"/>
+      <!-- Top Face -->
+      <polygon points="0,-54 52,-26 0,2 -52,-26" fill="url(#cubeTop)" stroke="#7DD3FC" stroke-width="1.4"/>
+      <!-- Left Face -->
+      <polygon points="-52,-26 0,2 0,58 -52,30" fill="url(#cubeLeft)" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.7"/>
+      <!-- Right Face -->
+      <polygon points="52,-26 52,30 0,58 0,2" fill="url(#cubeRight)" stroke="#C084FC" stroke-width="1.2" stroke-opacity="0.8"/>
+      <!-- Inner Floating Core -->
+      <polygon points="0,-24 20,-13 0,-2 -20,-13" fill="#FFFFFF" fill-opacity="0.45">
+        <animate attributeName="fill-opacity" values="0.25;0.75;0.25" dur="2.4s" repeatCount="indefinite"/>
+      </polygon>
+    </g>
+  </g>
+
+  <!-- Floating HUD Telemetry Corners -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#94A3B8">
+    <circle cx="28" cy="28" r="4" fill="#22C55E" filter="url(#neon)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="40" y="32" fill="#E2E8F0">[ SYS: ONLINE ]</text>
+    <text x="774" y="32" text-anchor="end" fill="#38BDF8">aasim@github:~$ whoami</text>
+    <text x="26" y="298" fill="#64748B">STACK // PY • C++ • TS • JS • SQL</text>
+    <text x="774" y="298" text-anchor="end" fill="#A855F7">[ ⌘K ] 3D TELEMETRY ACTIVE</text>
+  </g>
+
+  <!-- Foreground Title + Subtitle -->
+  <text x="400" y="248" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="22" font-weight="800" letter-spacing="2" fill="#F8FAFC">AASIM ANSARI</text>
+  <text x="400" y="272" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12.5" fill="#7DD3FC">Data &amp; Network Analytics  •  C++ Algorithms  •  Developer Tools</text>
+</svg>
