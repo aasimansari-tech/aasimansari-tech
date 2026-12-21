@@ -38,6 +38,7 @@ $ cat ./profile.json
 
 > *Every repo here was built to either uncover patterns in real-world data, solve a classic problem fast, or automate away tedious work. **If one sparks an idea, leave a ⭐ on your way out!***
 
+<!-- AUTO-REPOS:START -->
 <table>
   <tr>
     <td width="33%" valign="top">
@@ -68,11 +69,13 @@ $ cat ./profile.json
     </td>
   </tr>
 </table>
+<!-- AUTO-REPOS:END -->
 
 ---
 
 ### 🧰 Tech Stack
 
+<!-- AUTO-STACK:START -->
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
@@ -82,6 +85,7 @@ $ cat ./profile.json
 ![Data Analysis](https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8)
 
 </div>
+<!-- AUTO-STACK:END -->
 
 ---
 
