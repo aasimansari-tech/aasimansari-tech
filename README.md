@@ -45,8 +45,8 @@ $ cat ./profile.json
       <h4>📊 Data & Network Analytics</h4>
       <p>Turning messy datasets into clear stories and pipelines.</p>
       <ul>
-        <li><a href="https://github.com/aasimansari-tech/Online-Music-Store-Database-Auditing"><b>Online-Music-Store-Database-Auditing</b></a><br/><sub>TypeScript project</sub></li>
-        <li><a href="https://github.com/aasimansari-tech/Global-Macroeconomic-Auditing"><b>Global-Macroeconomic-Auditing</b></a><br/><sub>TypeScript project</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Global-Macroeconomic-Auditing"><b>Global-Macroeconomic-Auditing</b></a><br/><sub>🌍 Sovereign debt auditing & PostgreSQL analytics observatory across 124 nations and 25 World Bank indicators.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Online-Music-Store-Database-Auditing"><b>Online-Music-Store-Database-Auditing</b></a><br/><sub>🎵 PostgreSQL 3NF music store auditing & query optimization suite with an interactive React/TypeScript observatory.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Superstore-Analytics-Pipeline"><b>Superstore-Analytics-Pipeline</b></a><br/><sub>🚀 End-to-end retail analytics pipeline transforming Superstore sales data into actionable KPIs.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Amazon-Electronics-Sales-Data-Analysis"><b>Amazon-Electronics-Sales-Data-Analysis</b></a><br/><sub>🛒 Exploratory data analysis of Amazon electronics sales — revenue drivers, pricing trends, and category insights.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Zomato-Network-Analysis"><b>Zomato-Network-Analysis</b></a><br/><sub>📊 Network & graph analysis exploring restaurant ecosystems, clusters, and patterns in Zomato data.</sub></li>
@@ -109,7 +109,7 @@ $ cat ./profile.json
 
 <!-- AUTO-PULSE:START -->
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aasimansari-tech&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&v=30825589124" alt="GitHub Streak" />
+  <img src="./assets/pulse.svg?v=135_4" alt="GitHub Streak" />
 </div>
 <!-- AUTO-PULSE:END -->
 
