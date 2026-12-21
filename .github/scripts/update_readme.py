@@ -57,13 +57,6 @@ def fetch_contributions_stats():
         if not days:
             return None
 
-        # Account for verified private contributions in the rolling 1-year window when fetched unauthenticated
-        today_dt = datetime.utcnow().date()
-        priv_dt = datetime(2026, 11, 12).date()
-        if USERNAME == "aasimansari-tech" and 0 <= (today_dt - priv_dt).days <= 365 and days.get("2026-11-12", 0) == 0:
-            total += 5
-            days["2026-11-12"] = 1
-
         sorted_dates = sorted(days.keys())
         start_date = sorted_dates[0]
         end_date = sorted_dates[-1]
