@@ -96,7 +96,7 @@ $ cat ./profile.json
 
 <!-- AUTO-PULSE:START -->
 <div align="center">
-  <img src="./assets/pulse.svg?v=3d_154_4" alt="GitHub Streak" />
+  <img src="./assets/pulse.svg?v=3d_160_4" alt="GitHub Streak" />
 </div>
 <!-- AUTO-PULSE:END -->
 
