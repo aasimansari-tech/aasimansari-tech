@@ -7,8 +7,7 @@ USERNAME = os.environ.get("GITHUB_REPOSITORY_OWNER", "aasimansari-tech")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 
-def fetch_repos():
-    url = f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=updated"
+def api_get(url):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": f"{USERNAME}-readme-bot"}
     if TOKEN:
         headers["Authorization"] = f"Bearer {TOKEN}"
@@ -17,15 +16,29 @@ def fetch_repos():
         return json.loads(resp.read().decode("utf-8"))
 
 
+def fetch_repos():
+    return api_get(f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=updated")
+
+
+def fetch_latest_event_id():
+    try:
+        events = api_get(f"https://api.github.com/users/{USERNAME}/events/public?per_page=1")
+        if events:
+            return str(events[0].get("id", ""))
+    except Exception:
+        pass
+    return ""
+
+
 def categorize(repo):
     name = (repo.get("name") or "").lower()
     desc = (repo.get("description") or "").lower()
     lang = (repo.get("language") or "").lower()
     text = f"{name} {desc}"
-    if any(k in text for k in ["analysis", "analytics", "pipeline", "sales", "data", "zomato", "superstore", "ml", "ai"]):
-        return "data"
     if lang in ("c++", "c") or any(k in text for k in ["solver", "leetcode", "algo", "dsa", "cube"]):
         return "algo"
+    if any(k in text for k in ["analysis", "analytics", "pipeline", "sales", "data", "zomato", "superstore", "auditing", "macroeconomic", "database", "ml", "ai"]):
+        return "data"
     return "dev"
 
 
@@ -107,6 +120,15 @@ def build_stack(repos):
     return '<div align="center">\n\n' + "\n".join(badges) + "\n\n</div>"
 
 
+def build_pulse(event_id):
+    cache_param = f"&v={event_id}" if event_id else ""
+    return (
+        '<div align="center">\n'
+        f'  <img src="https://github-readme-streak-stats.herokuapp.com/?user={USERNAME}&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8{cache_param}" alt="GitHub Streak" />\n'
+        '</div>'
+    )
+
+
 def replace_section(text, tag, new_body):
     pattern = rf"(<!-- {tag}:START -->).*?(<!-- {tag}:END -->)"
     replacement = rf"\1\n{new_body}\n\2"
@@ -115,10 +137,12 @@ def replace_section(text, tag, new_body):
 
 def main():
     repos = fetch_repos()
+    event_id = fetch_latest_event_id()
     with open("README.md", "r", encoding="utf-8") as f:
         readme = f.read()
     updated = replace_section(readme, "AUTO-REPOS", build_tables(repos))
     updated = replace_section(updated, "AUTO-STACK", build_stack(repos))
+    updated = replace_section(updated, "AUTO-PULSE", build_pulse(event_id))
     if updated != readme:
         with open("README.md", "w", encoding="utf-8") as f:
             f.write(updated)
