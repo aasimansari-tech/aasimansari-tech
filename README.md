@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=180&section=header&text=aasim@github:~$%20whoami&fontSize=36&fontColor=38BDF8&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%E2%80%A2%20C%2B%2B%20Algorithms%20%E2%80%A2%20Developer%20Tools&descAlignY=62&descSize=16" width="100%" />
 
 </div>
-
+<td width="63%" valign="middle">
 <table>
 <tr>
 <td valign="middle">
@@ -15,15 +15,15 @@ $ cat ./profile.json
   "handle": "@aasimansari-tech",
   "focus": [
     "Data & Network Analytics",
-    "C++ Algorithms",
-    "Automation & Web Utilities"
+      "languages": ["Python", "C++", "JS", "TS"],
+      "status": "Shipping tools & solving DSA"
   ],
   "languages": ["Python", "C++", "JavaScript"],
   "status": "Shipping projects & solving algorithmic puzzles"
 }
-```
+<td width="37%" align="center" valign="middle">
 
-</td>
+<img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="180" alt="Coding animation" />
 <td align="center" valign="middle">
 
 <img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="280" alt="Coding animation" />
