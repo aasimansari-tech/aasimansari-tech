@@ -110,8 +110,8 @@ $ cat ./profile.json
 <!-- AUTO-PULSE:START -->
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=aasimansari-tech&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-<!-- AUTO-PULSE:END -->
 </div>
+<!-- AUTO-PULSE:END -->
 
 <details>
 <summary><b>💡 Want to explore? Click for a quick repo tour</b></summary>
