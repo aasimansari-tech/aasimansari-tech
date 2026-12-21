@@ -4,9 +4,7 @@
 
 </div>
 
-<table>
-<tr>
-<td width="63%" valign="middle">
+<img align="right" width="190" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Coding animation" />
 
 ```bash
 $ cat ./profile.json
@@ -22,15 +20,6 @@ $ cat ./profile.json
   "status": "Shipping tools & solving DSA"
 }
 ```
-
-</td>
-<td width="37%" align="center" valign="middle">
-
-<img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="180" alt="Coding animation" />
-
-</td>
-</tr>
-</table>
 
 ---
 
