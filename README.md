@@ -105,5 +105,4 @@ $ cat ./profile.json
 
 </details>
 
-<div align="center">
   <div align="center"><img src="./assets/footer-3d.svg" width="100%" alt="Cosmic Horizon Footer" /></div>
