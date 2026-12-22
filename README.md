@@ -32,6 +32,8 @@ $ cat ./profile.json
       <h4>📊 Data & Network Analytics</h4>
       <p>Turning messy datasets into clear stories and pipelines.</p>
       <ul>
+        <li><a href="https://github.com/aasimansari-tech/Criteo-uplift-causal-studio"><b>Criteo-uplift-causal-studio</b></a><br/><sub>📈 Causal uplift modeling pipeline (S/T/X-Learner ML, Qini/AUUC) on Criteo ad data with an interactive 3D WebGL causal studio.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Olist-delivery-delay-analytics"><b>Olist-delivery-delay-analytics</b></a><br/><sub>📦 Brazilian e-commerce delivery delay analytics with PostgreSQL 16, causal inference, ML risk modeling, Power BI & a 3D React UI.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Global-Macroeconomic-Auditing"><b>Global-Macroeconomic-Auditing</b></a><br/><sub>🌍 Sovereign debt auditing & PostgreSQL analytics observatory across 124 nations and 25 World Bank indicators.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Online-Music-Store-Database-Auditing"><b>Online-Music-Store-Database-Auditing</b></a><br/><sub>🎵 PostgreSQL 3NF music store auditing & query optimization suite with an interactive React/TypeScript observatory.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Superstore-Analytics-Pipeline"><b>Superstore-Analytics-Pipeline</b></a><br/><sub>🚀 End-to-end retail analytics pipeline transforming Superstore sales data into actionable KPIs.</sub></li>
@@ -59,7 +61,7 @@ $ cat ./profile.json
   </tr>
 </table>
 
-<p align="center"><sub>📦 <b>10</b> Public Repositories • ⭐ <b>0</b> Total Stars • Auto-synced via GitHub Actions</sub></p>
+<p align="center"><sub>📦 <b>12</b> Public Repositories • ⭐ <b>0</b> Total Stars • Auto-synced via GitHub Actions</sub></p>
 <!-- AUTO-REPOS:END -->
 
 ---
@@ -70,9 +72,9 @@ $ cat ./profile.json
 <div align="center">
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=38BDF8)
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
 ![C++](https://img.shields.io/badge/C++-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=FACC15)
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
 ![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316)
 ![Data Analysis](https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8)
 
