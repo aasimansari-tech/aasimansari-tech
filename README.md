@@ -45,8 +45,8 @@ $ cat ./profile.json
       <h4>⚡ Algorithms & C++</h4>
       <p>Low-level speed, state spaces, and problem solving.</p>
       <ul>
-        <li><a href="https://github.com/aasimansari-tech/LEETCODE-QS"><b>LEETCODE-QS</b></a><br/><sub>⚡ Curated collection of C++ LeetCode solutions for data structures, algorithms, and interview prep.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/RCube-Solver"><b>RCube-Solver</b></a><br/><sub>🧊 Fast, algorithmic Rubik's Cube solver written in C++.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/LEETCODE-QS"><b>LEETCODE-QS</b></a><br/><sub>⚡ Curated collection of C++ LeetCode solutions for data structures, algorithms, and interview prep.</sub></li>
       </ul>
     </td>
     <td width="33%" valign="top">
