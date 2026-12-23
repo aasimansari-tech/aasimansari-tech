@@ -28,29 +28,38 @@ $ cat ./profile.json
 <!-- AUTO-REPOS:START -->
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <h4>📊 Data & Network Analytics</h4>
-      <p>Turning messy datasets into clear stories and pipelines.</p>
+    <td width="50%" valign="top">
+      <h4>🧠 Data Science &amp; ML</h4>
+      <p>Predictive modeling, causal inference &amp; RAG systems.</p>
       <ul>
-        <li><a href="https://github.com/aasimansari-tech/Criteo-uplift-causal-studio"><b>Criteo-uplift-causal-studio</b></a><br/><sub>📈 Causal uplift modeling pipeline (S/T/X-Learner ML, Qini/AUUC) on Criteo ad data with an interactive 3D WebGL causal studio.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Superstore-Analytics-Pipeline"><b>Superstore-Analytics-Pipeline</b></a><br/><sub>🚀 SQL star-schema retail data warehouse, cosine recommender, seasonal forecasting, Streamlit & Tableau BI.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/ntsb-aviation-rag"><b>ntsb-aviation-rag</b></a><br/><sub>✈️ Hybrid RAG aviation safety assistant (FAISS + BM25 + Cross-Encoder) with strict PDF citations, eval suite & 3D UI.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Olist-delivery-delay-analytics"><b>Olist-delivery-delay-analytics</b></a><br/><sub>📦 Brazilian e-commerce delivery delay analytics with PostgreSQL 16, causal inference, ML risk modeling, Power BI & a 3D React UI.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/Criteo-uplift-causal-studio"><b>Criteo-uplift-causal-studio</b></a><br/><sub>📈 Causal uplift modeling pipeline (S/T/X-Learner ML, Qini/AUUC) on Criteo ad data with an interactive 3D WebGL causal studio.</sub></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📊 Data &amp; Business Analytics</h4>
+      <p>SQL auditing, BI dashboards, KPIs &amp; ETL pipelines.</p>
+      <ul>
         <li><a href="https://github.com/aasimansari-tech/Global-Macroeconomic-Auditing"><b>Global-Macroeconomic-Auditing</b></a><br/><sub>🌍 Sovereign debt auditing & PostgreSQL analytics observatory across 124 nations and 25 World Bank indicators.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Online-Music-Store-Database-Auditing"><b>Online-Music-Store-Database-Auditing</b></a><br/><sub>🎵 PostgreSQL 3NF music store auditing & query optimization suite with an interactive React/TypeScript observatory.</sub></li>
-        <li><a href="https://github.com/aasimansari-tech/Superstore-Analytics-Pipeline"><b>Superstore-Analytics-Pipeline</b></a><br/><sub>🚀 End-to-end retail analytics pipeline transforming Superstore sales data into actionable KPIs.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Amazon-Electronics-Sales-Data-Analysis"><b>Amazon-Electronics-Sales-Data-Analysis</b></a><br/><sub>🛒 Exploratory data analysis of Amazon electronics sales — revenue drivers, pricing trends, and category insights.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Zomato-Network-Analysis"><b>Zomato-Network-Analysis</b></a><br/><sub>📊 Network & graph analysis exploring restaurant ecosystems, clusters, and patterns in Zomato data.</sub></li>
       </ul>
     </td>
-    <td width="33%" valign="top">
-      <h4>⚡ Algorithms & C++</h4>
-      <p>Low-level speed, state spaces, and problem solving.</p>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚡ Algorithms &amp; C++</h4>
+      <p>Low-level speed, state spaces, and DSA.</p>
       <ul>
-        <li><a href="https://github.com/aasimansari-tech/RCube-Solver"><b>RCube-Solver</b></a><br/><sub>🧊 Fast, algorithmic Rubik's Cube solver written in C++.</sub></li>
+        <li><a href="https://github.com/aasimansari-tech/RCube-Solver"><b>RCube-Solver</b></a><br/><sub>🧊 C++17 O(1) bit-shift Rubik's Cube solver (up to 65,536×65,536) with React/TS 3D visualizer & live demo.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/LEETCODE-QS"><b>LEETCODE-QS</b></a><br/><sub>⚡ Curated collection of C++ LeetCode solutions for data structures, algorithms, and interview prep.</sub></li>
       </ul>
     </td>
-    <td width="33%" valign="top">
-      <h4>🛠️ Dev Utilities & Web</h4>
+    <td width="50%" valign="top">
+      <h4>🛠️ Dev Utilities &amp; Web</h4>
       <p>Lightweight tools and interactive JS/Python builds.</p>
       <ul>
         <li><a href="https://github.com/aasimansari-tech/Shuffle-Card-Deck"><b>Shuffle-Card-Deck</b></a><br/><sub>🃏 Interactive JavaScript card-deck shuffler and state simulation.</sub></li>
@@ -61,7 +70,7 @@ $ cat ./profile.json
   </tr>
 </table>
 
-<p align="center"><sub>📦 <b>12</b> Public Repositories • ⭐ <b>0</b> Total Stars • Auto-synced via GitHub Actions</sub></p>
+<p align="center"><sub>📦 <b>13</b> Public Repositories • ⭐ <b>0</b> Total Stars • Auto-synced via GitHub Actions</sub></p>
 <!-- AUTO-REPOS:END -->
 
 ---
@@ -71,8 +80,8 @@ $ cat ./profile.json
 <!-- AUTO-STACK:START -->
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=38BDF8)
 ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
+![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=38BDF8)
 ![C++](https://img.shields.io/badge/C++-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=FACC15)
 ![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316)
