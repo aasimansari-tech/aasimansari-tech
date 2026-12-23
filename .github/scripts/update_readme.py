@@ -25,10 +25,12 @@ def categorize(repo):
     desc = (repo.get("description") or "").lower()
     lang = (repo.get("language") or "").lower()
     text = f"{name} {desc}"
-    if lang in ("c++", "c") or any(k in text for k in ["solver", "leetcode", "algo", "dsa", "cube"]):
+    if any(k in text for k in ["rag", "uplift", "causal", "olist", "criteo", "ntsb", "ml", "ai", "nlp", "llm", "predict"]):
+        return "ml"
+    if lang in ("c++", "c") or any(k in text for k in ["rcube", "solver", "leetcode", "algo", "dsa", "cube"]):
         return "algo"
-    if any(k in text for k in ["analysis", "analytics", "pipeline", "sales", "data", "zomato", "superstore", "auditing", "macroeconomic", "database", "ml", "ai"]):
-        return "data"
+    if any(k in text for k in ["auditing", "macroeconomic", "database", "music-store", "superstore", "zomato", "amazon", "analytics", "analysis", "pipeline", "bi", "sql", "sales", "warehouse"]):
+        return "analytics"
     return "dev"
 
 
@@ -48,29 +50,39 @@ def build_repo_list(repos):
 
 def build_tables(repos):
     public_repos = [r for r in repos if not r.get("private") and r.get("name") != USERNAME]
-    data_repos = [r for r in public_repos if categorize(r) == "data"]
+    ml_repos = [r for r in public_repos if categorize(r) == "ml"]
+    analytics_repos = [r for r in public_repos if categorize(r) == "analytics"]
     algo_repos = [r for r in public_repos if categorize(r) == "algo"]
     dev_repos = [r for r in public_repos if categorize(r) == "dev"]
     total_stars = sum(r.get("stargazers_count", 0) for r in public_repos)
 
     return f"""<table>
   <tr>
-    <td width="33%" valign="top">
-      <h4>📊 Data & Network Analytics</h4>
-      <p>Turning messy datasets into clear stories and pipelines.</p>
+    <td width="50%" valign="top">
+      <h4>🧠 Data Science &amp; ML</h4>
+      <p>Predictive modeling, causal inference &amp; RAG systems.</p>
       <ul>
-        {build_repo_list(data_repos)}
+        {build_repo_list(ml_repos)}
       </ul>
     </td>
-    <td width="33%" valign="top">
-      <h4>⚡ Algorithms & C++</h4>
-      <p>Low-level speed, state spaces, and problem solving.</p>
+    <td width="50%" valign="top">
+      <h4>📊 Data &amp; Business Analytics</h4>
+      <p>SQL auditing, BI dashboards, KPIs &amp; ETL pipelines.</p>
+      <ul>
+        {build_repo_list(analytics_repos)}
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚡ Algorithms &amp; C++</h4>
+      <p>Low-level speed, state spaces, and DSA.</p>
       <ul>
         {build_repo_list(algo_repos)}
       </ul>
     </td>
-    <td width="33%" valign="top">
-      <h4>🛠️ Dev Utilities & Web</h4>
+    <td width="50%" valign="top">
+      <h4>🛠️ Dev Utilities &amp; Web</h4>
       <p>Lightweight tools and interactive JS/Python builds.</p>
       <ul>
         {build_repo_list(dev_repos)}
