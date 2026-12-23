@@ -10,9 +10,9 @@ $ cat ./profile.json
   "name": "Aasim Ansari",
   "handle": "@aasimansari-tech",
   "focus": [
-    "Data & Network Analytics",
-    "C++ Algorithms",
-    "Automation & Web Utilities"
+    "Data Science (RAG & Causal ML)",
+    "SQL & BI Analytics",
+    "C++ & 3D Web Systems"
   ],
   "languages": ["Python", "C++", "JS", "TS"],
   "status": "Shipping tools & solving DSA"
