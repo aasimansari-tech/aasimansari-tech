@@ -20,16 +20,26 @@ def fetch_repos():
     return api_get(f"https://api.github.com/users/{USERNAME}/repos?per_page=100&sort=updated")
 
 
+def has_keyword(text, keywords):
+    for k in keywords:
+        if len(k) <= 3:
+            if re.search(rf"(?<![a-z0-9]){re.escape(k)}(?![a-z0-9])", text):
+                return True
+        elif k in text:
+            return True
+    return False
+
+
 def categorize(repo):
     name = (repo.get("name") or "").lower()
     desc = (repo.get("description") or "").lower()
     lang = (repo.get("language") or "").lower()
     text = f"{name} {desc}"
-    if any(k in text for k in ["rag", "uplift", "causal", "olist", "criteo", "ntsb", "ml", "ai", "nlp", "llm", "predict"]):
+    if has_keyword(text, ["rag", "uplift", "causal", "olist", "criteo", "ntsb", "ml", "ai", "nlp", "llm", "predict"]):
         return "ml"
-    if lang in ("c++", "c") or any(k in text for k in ["rcube", "solver", "leetcode", "algo", "dsa", "cube"]):
+    if lang in ("c++", "c") or has_keyword(text, ["rcube", "solver", "leetcode", "algo", "dsa", "cube"]):
         return "algo"
-    if any(k in text for k in ["auditing", "macroeconomic", "database", "music-store", "superstore", "zomato", "amazon", "analytics", "analysis", "pipeline", "bi", "sql", "sales", "warehouse"]):
+    if has_keyword(text, ["auditing", "macroeconomic", "database", "music-store", "superstore", "zomato", "amazon", "analytics", "analysis", "pipeline", "bi", "sql", "sales", "warehouse"]):
         return "analytics"
     return "dev"
 
