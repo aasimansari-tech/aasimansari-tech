@@ -21,46 +21,46 @@
   <rect width="800" height="84" rx="12" fill="url(#mbg)" stroke="#1E293B" stroke-width="1.2"/>
 
   <g clip-path="url(#trackClip)">
-    <!-- Track 1: Scrolls Left (Primary Capability Pills, duplicated at +960px for seamless loop) -->
+    <!-- Track 1: Scrolls Left (duplicated at +1020px for seamless loop) -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-960 0" dur="18s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1020 0" dur="19s" repeatCount="indefinite"/>
       <!-- Set A -->
       <g transform="translate(0, 12)">
-        <rect x="0" y="0" width="150" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.6"/>
-        <text x="75" y="17" text-anchor="middle" fill="#E0F2FE">⚡ C++ ALGORITHMS</text>
-        <rect x="164" y="0" width="166" height="26" rx="13" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.6"/>
-        <text x="247" y="17" text-anchor="middle" fill="#F3E8FF">📊 NETWORK ANALYTICS</text>
-        <rect x="344" y="0" width="150" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.6"/>
-        <text x="419" y="17" text-anchor="middle" fill="#E0F2FE">🗄️ POSTGRESQL 3NF</text>
-        <rect x="508" y="0" width="152" height="26" rx="13" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.6"/>
-        <text x="584" y="17" text-anchor="middle" fill="#CFFAFE">🐍 PYTHON PIPELINES</text>
-        <rect x="674" y="0" width="154" height="26" rx="13" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.6"/>
-        <text x="751" y="17" text-anchor="middle" fill="#F3E8FF">⚛️ REACT &amp; TS</text>
-        <rect x="842" y="0" width="104" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.6"/>
-        <text x="894" y="17" text-anchor="middle" fill="#E0F2FE">🚀 BI &amp; KPI</text>
+        <rect x="0" y="0" width="160" height="26" rx="13" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.7"/>
+        <text x="80" y="17" text-anchor="middle" fill="#F3E8FF">🧠 AI &amp; RAG SYSTEMS</text>
+        <rect x="174" y="0" width="170" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.7"/>
+        <text x="259" y="17" text-anchor="middle" fill="#E0F2FE">📈 CAUSAL &amp; FRAUD ML</text>
+        <rect x="358" y="0" width="136" height="26" rx="13" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.7"/>
+        <text x="426" y="17" text-anchor="middle" fill="#CFFAFE">🔬 DATA SCIENCE</text>
+        <rect x="508" y="0" width="166" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.7"/>
+        <text x="591" y="17" text-anchor="middle" fill="#E0F2FE">📊 SQL &amp; BI ANALYTICS</text>
+        <rect x="688" y="0" width="152" height="26" rx="13" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.7"/>
+        <text x="764" y="17" text-anchor="middle" fill="#F3E8FF">⚡ C++ ALGORITHMS</text>
+        <rect x="854" y="0" width="152" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.7"/>
+        <text x="930" y="17" text-anchor="middle" fill="#E0F2FE">⚛️ REACT &amp; 3D WEBGL</text>
       </g>
-      <!-- Set B (exact duplicate shifted +960px) -->
-      <g transform="translate(960, 12)">
-        <rect x="0" y="0" width="150" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.6"/>
-        <text x="75" y="17" text-anchor="middle" fill="#E0F2FE">⚡ C++ ALGORITHMS</text>
-        <rect x="164" y="0" width="166" height="26" rx="13" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.6"/>
-        <text x="247" y="17" text-anchor="middle" fill="#F3E8FF">📊 NETWORK ANALYTICS</text>
-        <rect x="344" y="0" width="150" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.6"/>
-        <text x="419" y="17" text-anchor="middle" fill="#E0F2FE">🗄️ POSTGRESQL 3NF</text>
-        <rect x="508" y="0" width="152" height="26" rx="13" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.6"/>
-        <text x="584" y="17" text-anchor="middle" fill="#CFFAFE">🐍 PYTHON PIPELINES</text>
-        <rect x="674" y="0" width="154" height="26" rx="13" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.6"/>
-        <text x="751" y="17" text-anchor="middle" fill="#F3E8FF">⚛️ REACT &amp; TS</text>
-        <rect x="842" y="0" width="104" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.6"/>
-        <text x="894" y="17" text-anchor="middle" fill="#E0F2FE">🚀 BI &amp; KPI</text>
+      <!-- Set B (exact duplicate shifted +1020px) -->
+      <g transform="translate(1020, 12)">
+        <rect x="0" y="0" width="160" height="26" rx="13" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.7"/>
+        <text x="80" y="17" text-anchor="middle" fill="#F3E8FF">🧠 AI &amp; RAG SYSTEMS</text>
+        <rect x="174" y="0" width="170" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.7"/>
+        <text x="259" y="17" text-anchor="middle" fill="#E0F2FE">📈 CAUSAL &amp; FRAUD ML</text>
+        <rect x="358" y="0" width="136" height="26" rx="13" fill="#0F172A" stroke="#22D3EE" stroke-opacity="0.7"/>
+        <text x="426" y="17" text-anchor="middle" fill="#CFFAFE">🔬 DATA SCIENCE</text>
+        <rect x="508" y="0" width="166" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.7"/>
+        <text x="591" y="17" text-anchor="middle" fill="#E0F2FE">📊 SQL &amp; BI ANALYTICS</text>
+        <rect x="688" y="0" width="152" height="26" rx="13" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.7"/>
+        <text x="764" y="17" text-anchor="middle" fill="#F3E8FF">⚡ C++ ALGORITHMS</text>
+        <rect x="854" y="0" width="152" height="26" rx="13" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.7"/>
+        <text x="930" y="17" text-anchor="middle" fill="#E0F2FE">⚛️ REACT &amp; 3D WEBGL</text>
       </g>
     </g>
 
-    <!-- Track 2: Counter-Scrolls Right (Telemetry Ticker) -->
+    <!-- Track 2: Counter-Scrolls Right -->
     <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#64748B">
-      <animateTransform attributeName="transform" type="translate" from="-800 0" to="0 0" dur="22s" repeatCount="indefinite"/>
-      <text x="20" y="66">• ZOMATO GRAPH ANALYSIS  •  SOVEREIGN DEBT OBSERVATORY  •  SONICLEDGER 3NF  •  RCUBE SOLVER C++  •  SUPERSTORE ETL  •</text>
-      <text x="820" y="66">• ZOMATO GRAPH ANALYSIS  •  SOVEREIGN DEBT OBSERVATORY  •  SONICLEDGER 3NF  •  RCUBE SOLVER C++  •  SUPERSTORE ETL  •</text>
+      <animateTransform attributeName="transform" type="translate" from="-880 0" to="0 0" dur="22s" repeatCount="indefinite"/>
+      <text x="20" y="66">• NTSB AVIATION RAG  •  CRITEO UPLIFT STUDIO  •  SENTINELCIS FRAUD ML  •  OLIST DELAY ANALYTICS  •  RCUBE SOLVER C++  •</text>
+      <text x="900" y="66">• NTSB AVIATION RAG  •  CRITEO UPLIFT STUDIO  •  SENTINELCIS FRAUD ML  •  OLIST DELAY ANALYTICS  •  RCUBE SOLVER C++  •</text>
     </g>
   </g>
 
