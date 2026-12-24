@@ -2,7 +2,7 @@
 
 
 
-<div align="center"><img src="./assets/marquee-3d.svg" width="100%" alt="Scrolling Tech & Project Marquee" /></div>
+<div align="center"><img src="./assets/marquee-3d.svg?v=2" width="100%" alt="Scrolling Tech & Project Marquee" /></div>
 
 ```bash
 $ cat ./profile.json
