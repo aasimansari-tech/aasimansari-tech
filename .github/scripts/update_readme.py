@@ -127,8 +127,15 @@ def build_stack(repos):
         if lang and lang in LANG_BADGES and lang not in seen:
             seen.append(lang)
     badges = [LANG_BADGES[l] for l in seen]
-    badges.append("![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316)")
-    badges.append("![Data Analysis](https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8)")
+    badges.extend([
+        "![AI & RAG](https://img.shields.io/badge/AI_%26_RAG-0F172A?style=for-the-badge&logo=openai&logoColor=A855F7)",
+        "![Machine Learning](https://img.shields.io/badge/Machine_Learning-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=38BDF8)",
+        "![Data Science](https://img.shields.io/badge/Data_Science-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8)",
+        "![Data Analytics](https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge&logo=plotly&logoColor=38BDF8)",
+        "![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8)",
+        "![React & 3D](https://img.shields.io/badge/React_%26_3D-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8)",
+        "![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316)",
+    ])
     return '<div align="center">\n\n' + "\n".join(badges) + "\n\n</div>"
 
 
