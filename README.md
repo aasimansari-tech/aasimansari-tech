@@ -85,8 +85,13 @@ $ cat ./profile.json
 ![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
 ![C++](https://img.shields.io/badge/C++-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=FACC15)
+![AI & RAG](https://img.shields.io/badge/AI_%26_RAG-0F172A?style=for-the-badge&logo=openai&logoColor=A855F7)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-0F172A?style=for-the-badge&logo=scikitlearn&logoColor=38BDF8)
+![Data Science](https://img.shields.io/badge/Data_Science-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge&logo=plotly&logoColor=38BDF8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8)
+![React & 3D](https://img.shields.io/badge/React_%26_3D-0F172A?style=for-the-badge&logo=react&logoColor=38BDF8)
 ![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316)
-![Data Analysis](https://img.shields.io/badge/Data_Analytics-0F172A?style=for-the-badge&logo=pandas&logoColor=38BDF8)
 
 </div>
 <!-- AUTO-STACK:END -->
