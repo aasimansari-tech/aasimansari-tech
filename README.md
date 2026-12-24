@@ -32,7 +32,6 @@ $ cat ./profile.json
       <h4>🧠 Data Science &amp; ML</h4>
       <p>Predictive modeling, causal inference &amp; RAG systems.</p>
       <ul>
-        <li><a href="https://github.com/aasimansari-tech/Superstore-Analytics-Pipeline"><b>Superstore-Analytics-Pipeline</b></a><br/><sub>🚀 SQL star-schema retail data warehouse, cosine recommender, seasonal forecasting, Streamlit & Tableau BI.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/ntsb-aviation-rag"><b>ntsb-aviation-rag</b></a><br/><sub>✈️ Hybrid RAG aviation safety assistant (FAISS + BM25 + Cross-Encoder) with strict PDF citations, eval suite & 3D UI.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Olist-delivery-delay-analytics"><b>Olist-delivery-delay-analytics</b></a><br/><sub>📦 Brazilian e-commerce delivery delay analytics with PostgreSQL 16, causal inference, ML risk modeling, Power BI & a 3D React UI.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Criteo-uplift-causal-studio"><b>Criteo-uplift-causal-studio</b></a><br/><sub>📈 Causal uplift modeling pipeline (S/T/X-Learner ML, Qini/AUUC) on Criteo ad data with an interactive 3D WebGL causal studio.</sub></li>
@@ -42,6 +41,7 @@ $ cat ./profile.json
       <h4>📊 Data &amp; Business Analytics</h4>
       <p>SQL auditing, BI dashboards, KPIs &amp; ETL pipelines.</p>
       <ul>
+        <li><a href="https://github.com/aasimansari-tech/Superstore-Analytics-Pipeline"><b>Superstore-Analytics-Pipeline</b></a><br/><sub>🚀 SQL star-schema retail data warehouse, cosine recommender, seasonal forecasting, Streamlit & Tableau BI.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Global-Macroeconomic-Auditing"><b>Global-Macroeconomic-Auditing</b></a><br/><sub>🌍 Sovereign debt auditing & PostgreSQL analytics observatory across 124 nations and 25 World Bank indicators.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Online-Music-Store-Database-Auditing"><b>Online-Music-Store-Database-Auditing</b></a><br/><sub>🎵 PostgreSQL 3NF music store auditing & query optimization suite with an interactive React/TypeScript observatory.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Amazon-Electronics-Sales-Data-Analysis"><b>Amazon-Electronics-Sales-Data-Analysis</b></a><br/><sub>🛒 Exploratory data analysis of Amazon electronics sales — revenue drivers, pricing trends, and category insights.</sub></li>
