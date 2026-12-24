@@ -32,6 +32,7 @@ $ cat ./profile.json
       <h4>🧠 Data Science &amp; ML</h4>
       <p>Predictive modeling, causal inference &amp; RAG systems.</p>
       <ul>
+        <li><a href="https://github.com/aasimansari-tech/cost-aware-fraud-ml"><b>cost-aware-fraud-ml</b></a><br/><sub>🛡️ Cost-sensitive IEEE-CIS fraud detection (LightGBM, SHAP, PR-AUC thresholding) with FastAPI & a 3D WebGL React studio.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/ntsb-aviation-rag"><b>ntsb-aviation-rag</b></a><br/><sub>✈️ Hybrid RAG aviation safety assistant (FAISS + BM25 + Cross-Encoder) with strict PDF citations, eval suite & 3D UI.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Olist-delivery-delay-analytics"><b>Olist-delivery-delay-analytics</b></a><br/><sub>📦 Brazilian e-commerce delivery delay analytics with PostgreSQL 16, causal inference, ML risk modeling, Power BI & a 3D React UI.</sub></li>
         <li><a href="https://github.com/aasimansari-tech/Criteo-uplift-causal-studio"><b>Criteo-uplift-causal-studio</b></a><br/><sub>📈 Causal uplift modeling pipeline (S/T/X-Learner ML, Qini/AUUC) on Criteo ad data with an interactive 3D WebGL causal studio.</sub></li>
@@ -70,7 +71,7 @@ $ cat ./profile.json
   </tr>
 </table>
 
-<p align="center"><sub>📦 <b>13</b> Public Repositories • ⭐ <b>0</b> Total Stars • Auto-synced via GitHub Actions</sub></p>
+<p align="center"><sub>📦 <b>14</b> Public Repositories • ⭐ <b>0</b> Total Stars • Auto-synced via GitHub Actions</sub></p>
 <!-- AUTO-REPOS:END -->
 
 ---
@@ -80,8 +81,8 @@ $ cat ./profile.json
 <!-- AUTO-STACK:START -->
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
 ![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=38BDF8)
+![Python](https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8)
 ![C++](https://img.shields.io/badge/C++-0F172A?style=for-the-badge&logo=cplusplus&logoColor=38BDF8)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=FACC15)
 ![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F97316)
