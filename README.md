@@ -110,9 +110,10 @@ $ cat ./profile.json
 <details>
 <summary><b>💡 Want to explore? Click for a quick repo tour</b></summary>
 
-1. Start with **Data** → Check out [`Zomato-Network-Analysis`](https://github.com/aasimansari-tech/Zomato-Network-Analysis)
-2. Love **C++ & Algorithms** → Try [`RCube-Solver`](https://github.com/aasimansari-tech/RCube-Solver)
-3. Need a **Python tool** → Inspect [`Slack_Archiver`](https://github.com/aasimansari-tech/Slack_Archiver)
+1. Start with **AI & RAG** → [`ntsb-aviation-rag`](https://github.com/aasimansari-tech/ntsb-aviation-rag)
+2. Explore **Causal & Fraud ML** → [`Criteo-uplift-causal-studio`](https://github.com/aasimansari-tech/Criteo-uplift-causal-studio) & [`cost-aware-fraud-ml`](https://github.com/aasimansari-tech/cost-aware-fraud-ml)
+3. Dive into **Data Science & SQL** → [`Olist-delivery-delay-analytics`](https://github.com/aasimansari-tech/Olist-delivery-delay-analytics) & [`Global-Macroeconomic-Auditing`](https://github.com/aasimansari-tech/Global-Macroeconomic-Auditing)
+4. Love **C++ & 3D Systems** → Try [`RCube-Solver`](https://github.com/aasimansari-tech/RCube-Solver)
 
 </details>
 
